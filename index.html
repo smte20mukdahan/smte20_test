@@ -1061,6 +1061,300 @@
       th { background: #e2e8f0 !important; border: 1px solid #0f172a !important; }
       .corp-doc-header, .corp-doc-footer { display: block !important; }
     }
+
+    /* ==================== V2.5 MODERN UI OVERHAUL ==================== */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: rgba(148, 163, 184, 0.12); border-radius: 99px; }
+    ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.45); border-radius: 99px; border: 2px solid transparent; background-clip: content-box; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--primary); border: 2px solid transparent; background-clip: content-box; }
+
+    body {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      letter-spacing: 0.01em;
+    }
+
+    /* Refined Sandbox Top Ribbon */
+    .sandbox-ribbon {
+      background: linear-gradient(90deg, #92400e, #d97706, #b45309);
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 5px 14px;
+      letter-spacing: 0.4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border-bottom: 1px solid rgba(255,255,255,0.2);
+    }
+
+    /* Glassmorphic Floating Navbar */
+    .navbar {
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(20px) saturate(160%);
+      -webkit-backdrop-filter: blur(20px) saturate(160%);
+      border-bottom: 1px solid rgba(203, 213, 225, 0.6);
+      padding: 12px 28px;
+      box-shadow: 0 8px 30px -10px rgba(15, 23, 42, 0.08);
+    }
+    body.theme-dark .navbar {
+      background: rgba(15, 23, 42, 0.82);
+      border-bottom: 1px solid rgba(71, 85, 105, 0.45);
+    }
+
+    .brand-logo {
+      width: 46px; height: 46px;
+      box-shadow: 0 8px 20px -4px rgba(217, 119, 6, 0.35), inset 0 1px 1px rgba(255,255,255,0.4);
+      transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .brand:hover .brand-logo { transform: rotate(-4deg) scale(1.05); }
+
+    /* Pill Navigation Bar */
+    .nav-tabs {
+      background: rgba(148, 163, 184, 0.14);
+      padding: 5px;
+      border-radius: 16px;
+      border: 1px solid rgba(203, 213, 225, 0.55);
+      gap: 4px;
+    }
+    body.theme-dark .nav-tabs {
+      background: rgba(30, 41, 59, 0.7);
+      border-color: rgba(71, 85, 105, 0.5);
+    }
+    .nav-btn {
+      border-radius: 12px;
+      padding: 8px 14px;
+      font-weight: 500;
+      font-size: 0.84rem;
+    }
+    .nav-btn.active {
+      box-shadow: 0 6px 16px -3px rgba(217, 119, 6, 0.42);
+    }
+
+    /* Sleek Marquee Ticker */
+    .marquee-wrap {
+      height: 36px;
+      font-size: 0.84rem;
+      box-shadow: inset 0 -1px 0 rgba(255,255,255,0.12);
+    }
+
+    /* Container & Card Elevation */
+    .container {
+      max-width: 1320px;
+      margin: 26px auto;
+      padding: 0 22px 72px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid rgba(226, 232, 240, 0.85);
+      border-radius: calc(var(--radius) + 2px);
+      padding: 26px;
+      box-shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.06), 0 1px 3px rgba(15, 23, 42, 0.03);
+      margin-bottom: 24px;
+    }
+    body.theme-dark .card {
+      border-color: rgba(51, 65, 85, 0.75);
+      box-shadow: 0 14px 36px -10px rgba(0, 0, 0, 0.45);
+    }
+    .card h3 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+
+    /* Hero Banner Mesh & Glass Depth */
+    .hero-banner {
+      border-radius: calc(var(--radius) + 6px);
+      padding: 36px 38px;
+      box-shadow: 0 24px 48px -14px rgba(217, 119, 6, 0.32);
+      border: 1px solid rgba(255, 255, 255, 0.32);
+    }
+    .hero-banner::after {
+      content: "";
+      position: absolute;
+      width: 280px; height: 280px;
+      right: -60px; top: -80px;
+      background: radial-gradient(circle, rgba(255,255,255,0.22) 0%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* Active Part Bar */
+    .active-part-bar {
+      border-radius: calc(var(--radius) + 2px);
+      padding: 16px 22px;
+      border: 1px solid rgba(217, 119, 6, 0.35);
+      border-left: 5px solid var(--primary);
+      box-shadow: 0 8px 24px -8px rgba(15, 23, 42, 0.06);
+    }
+
+    /* Fintech KPI Stat Cards */
+    .stats-grid {
+      gap: 18px;
+      margin-bottom: 24px;
+    }
+    .stat-card {
+      border-radius: calc(var(--radius) + 2px);
+      padding: 22px 24px;
+      border: 1px solid rgba(226, 232, 240, 0.9);
+      box-shadow: 0 10px 28px -10px rgba(15, 23, 42, 0.06);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    body.theme-dark .stat-card {
+      border-color: rgba(51, 65, 85, 0.75);
+    }
+    .stat-card .label {
+      font-size: 0.84rem;
+      letter-spacing: 0.01em;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .stat-card .value {
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+    }
+
+    /* Modern Filter Pills */
+    .filter-pill {
+      padding: 8px 16px;
+      border-radius: 12px;
+      font-size: 0.83rem;
+      border: 1px solid rgba(203, 213, 225, 0.85);
+      box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+    }
+    .filter-pill.active {
+      border-radius: 12px;
+      box-shadow: 0 6px 14px -3px rgba(217, 119, 6, 0.38);
+    }
+
+    /* Member Status Cards on Home */
+    #home-member-cards {
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 16px;
+    }
+    .member-status-card {
+      border-radius: 16px !important;
+      padding: 16px 18px !important;
+      transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s ease !important;
+      box-shadow: 0 4px 14px -4px rgba(15, 23, 42, 0.06) !important;
+    }
+    .member-status-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 24px -6px rgba(15, 23, 42, 0.12) !important;
+    }
+
+    /* Modern Buttons & Inputs */
+    .btn {
+      border-radius: 12px;
+      padding: 9px 17px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+    .btn-sm { padding: 6px 12px; border-radius: 10px; }
+    input, select, textarea {
+      border-radius: 12px;
+      padding: 10px 14px;
+      border: 1.5px solid rgba(203, 213, 225, 0.9);
+      background: rgba(255, 255, 255, 0.95);
+    }
+
+    /* Refined Data Tables */
+    .table-responsive {
+      border-radius: 16px;
+      border: 1px solid rgba(203, 213, 225, 0.8);
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.02);
+    }
+    th {
+      padding: 13px 14px;
+      font-size: 0.82rem;
+      text-transform: none;
+      letter-spacing: 0.01em;
+      border-bottom: 1.5px solid var(--border-color);
+    }
+    td {
+      padding: 12px 14px;
+      vertical-align: middle;
+    }
+    tbody tr {
+      transition: background-color 0.15s ease;
+    }
+    tbody tr:hover {
+      background: rgba(217, 119, 6, 0.055);
+    }
+
+    /* Crisp Session Checkboxes */
+    .session-box {
+      min-width: 40px;
+      height: 34px;
+      border-radius: 10px;
+      font-weight: 700;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+      transition: all 0.18s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .session-box:hover:not(.readonly) {
+      transform: scale(1.1);
+      box-shadow: 0 4px 10px rgba(217, 119, 6, 0.25);
+    }
+    .session-box.paid {
+      background: linear-gradient(135deg, #10b981, #059669);
+      border-color: #059669;
+      box-shadow: 0 3px 8px rgba(5, 150, 105, 0.28);
+    }
+
+    /* Admin Studio Tabs */
+    .studio-tabs {
+      background: rgba(255, 255, 255, 0.72);
+      backdrop-filter: blur(12px);
+      padding: 7px;
+      border-radius: 18px;
+      border: 1px solid rgba(203, 213, 225, 0.75);
+      box-shadow: 0 4px 16px -4px rgba(15, 23, 42, 0.05);
+    }
+    body.theme-dark .studio-tabs {
+      background: rgba(15, 23, 42, 0.78);
+      border-color: rgba(71, 85, 105, 0.5);
+    }
+    .studio-tab-btn {
+      padding: 10px 18px;
+      border-radius: 13px;
+    }
+
+    /* Modal Polish */
+    .modal-backdrop {
+      background: rgba(2, 6, 23, 0.68);
+      backdrop-filter: blur(8px);
+    }
+    .modal-box {
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      animation: modalPopIn 0.24s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    @keyframes modalPopIn {
+      from { opacity: 0; transform: scale(0.94) translateY(10px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    /* Patch Note Cards */
+    .patch-card {
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: 0 8px 24px -6px rgba(15, 23, 42, 0.06);
+      border: 1px solid rgba(203, 213, 225, 0.6);
+      border-left-width: 6px;
+      transition: transform 0.2s ease;
+    }
+    .patch-card:hover { transform: translateY(-2px); }
+
   </style>
 </head>
 <body class="anim-card-hover">
@@ -2359,12 +2653,14 @@
     const DEFAULT_ADMIN_PASS = "33896060853";
     const STORAGE_KEY = "class_fund_v2_0_TEST_SANDBOX";
 
+    const STUDENT_EMAILS = [];
+
     const DEFAULT_STUDENTS = Array.from({ length: 30 }, (_, i) => ({
       id: i + 1,
       no: i + 1,
-      studentCode: `67${String(1001 + i)}`,
-      name: `นักเรียนทดสอบคนที่ ${i + 1}`,
-      email: `student${i + 1}@school.ac.th`
+      studentCode: "",
+      name: `นักเรียนเลขที่ ${i + 1}`,
+      email: ""
     }));
 
     const DEFAULT_PARTS = [
@@ -2559,8 +2855,8 @@
           appState.students = (appState.students || DEFAULT_STUDENTS).map((st, idx) => ({
             id: st.id || (idx + 1),
             no: st.no || (idx + 1),
-            studentCode: st.studentCode !== undefined ? st.studentCode : `67${String(1001 + idx)}`,
-            name: st.name || `นักเรียนทดสอบคนที่ ${idx + 1}`,
+            studentCode: st.studentCode !== undefined ? st.studentCode : "",
+            name: st.name || `นักเรียนเลขที่ ${idx + 1}`,
             email: st.email !== undefined ? st.email : ""
           }));
         }
@@ -2675,7 +2971,7 @@
             id: st.id || (idx + 1),
             no: st.no || (idx + 1),
             studentCode: st.studentCode !== undefined ? st.studentCode : "",
-            name: st.name || `นักเรียนทดสอบคนที่ ${idx + 1}`,
+            name: st.name || `นักเรียนเลขที่ ${idx + 1}`,
             email: st.email !== undefined ? st.email : ""
           }));
           appState.parts = data.parts || appState.parts;
@@ -3435,7 +3731,10 @@
         if (!matchesSearch || !matchesFilter) return;
 
         const div = document.createElement("div");
-        div.style.cssText = `border: 1.5px solid ${statusInfo.border}; border-left-width: 6px; border-radius: 16px; padding: 14px 16px; background: white; color: #0f172a; display: flex; justify-content: space-between; align-items: center; gap: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.03);`;
+        div.className = "member-status-card";
+        const cardSurface = appState.settings.systemTheme === "dark" ? "#1e293b" : "#ffffff";
+        const cardText = appState.settings.systemTheme === "dark" ? "#f8fafc" : "#0f172a";
+        div.style.cssText = `border: 1.5px solid ${statusInfo.border}; border-left-width: 6px; background: ${cardSurface}; color: ${cardText}; display: flex; justify-content: space-between; align-items: center; gap: 10px;`;
         div.innerHTML = `
           <div>
             <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
@@ -4262,85 +4561,85 @@
       if (!part) return;
       const recipients = appState.students.filter(st => st.email && st.email.includes("@"));
       if (recipients.length === 0) {
-        if (isManualForce) showToast("⚠️ ไม่พบอีเมลของนักเรียนในระบบ (กรุณาเพิ่มอีเมลในแท็บรายชื่อสมาชิก)");
+        if (isManualForce) showToast("⚠️ ไม่พบอีเมลของนักเรียนในรายชื่อสมาชิก");
         return;
       }
 
-      const cutoff = getEffectiveCutoffDate();
-      let targetS = 1;
-      for (let s = 1; s <= part.sessions; s++) {
-        if (part.dates && part.dates[s] && part.dates[s] <= cutoff) targetS = s;
-      }
-      const weekLabel = (part.labels && part.labels[targetS]) ? part.labels[targetS] : `สัปดาห์ ${targetS}`;
-      const payDate = (part.dates && part.dates[targetS]) ? formatThaiShortDate(part.dates[targetS]) : formatThaiShortDate(cutoff);
-      const amount = getSessionAmount(part, targetS);
+      const targetSession = resolveLatestHomeSession() || {
+        label: (part.labels && part.labels[1]) ? part.labels[1] : "สัปดาห์ 1",
+        date: (part.dates && part.dates[1]) ? part.dates[1] : new Date().toISOString().split("T")[0],
+        required: getSessionAmount(part, 1)
+      };
 
       const cleanAcc = (appState.settings.qrAccount || "0812345678").replace(/[^0-9]/g, "");
-      const qrImageUrl = (appState.settings.qrMode === "image" && appState.settings.qrImage && !appState.settings.qrImage.startsWith("data:"))
-        ? appState.settings.qrImage
-        : `https://promptpay.io/${cleanAcc}/${amount}.png`;
-
-      const senderName = appState.settings.emailSenderName || "[ทดสอบ] ฝ่ายการเงินและบัญชี กองทุนห้องเรียน";
-      const noReplyText = appState.settings.emailNoReplyText || "⚠️ [ข้อความทดสอบ] อีเมลฉบับนี้เป็นการแจ้งเตือนอัตโนมัติจากระบบทดสอบ กรุณาอย่าตอบกลับ";
-      const rawTemplate = appState.settings.emailTemplate || "[ทดสอบระบบ] เรียน {ชื่อ} แจ้งกำหนดการชำระเงินห้อง {พาร์ท} ({สัปดาห์}) วันที่ {วันที่} ยอดที่ต้องชำระ {ยอดเงิน} บาท กรุณาสแกน QR Code ด้านล่างเพื่อชำระเงิน";
+      const senderName = appState.settings.emailSenderName || "ฝ่ายการเงินและบัญชี กองทุนห้องเรียน";
+      const template = appState.settings.emailTemplate || "เรียน {ชื่อ} แจ้งกำหนดการชำระเงินห้อง {พาร์ท} ({สัปดาห์}) วันที่ {วันที่} ยอดที่ต้องชำระ {ยอดเงิน} บาท";
+      const noReply = appState.settings.emailNoReplyText || "⚠️ อีเมลฉบับนี้เป็นการแจ้งเตือนอัตโนมัติจากระบบ กรุณาอย่าตอบกลับ";
 
       const emailItems = recipients.map(st => {
-        const msgBody = rawTemplate
+        const arrears = getStudentArrearsDetails(st.id, "all", "due").totalOwed;
+        const payAmt = arrears > 0 ? arrears : targetSession.required;
+        const qrUrl = `https://promptpay.io/${cleanAcc}${payAmt > 0 ? "/" + payAmt : ""}.png`;
+        const dateFormatted = targetSession.date ? formatThaiShortDate(targetSession.date) : "ตามกำหนดการ";
+
+        const bodyText = template
           .replace(/\{ชื่อ\}/g, st.name)
           .replace(/\{พาร์ท\}/g, part.title)
-          .replace(/\{สัปดาห์\}/g, weekLabel)
-          .replace(/\{วันที่\}/g, payDate)
-          .replace(/\{ยอดเงิน\}/g, amount);
+          .replace(/\{สัปดาห์\}/g, targetSession.label)
+          .replace(/\{วันที่\}/g, dateFormatted)
+          .replace(/\{ยอดเงิน\}/g, payAmt);
 
         return {
           to: st.email,
           studentName: st.name,
-          subject: `[TEST แจ้งเตือนเงินห้อง] ${part.title} - ${weekLabel} (${payDate})`,
-          body: msgBody,
-          qrUrl: qrImageUrl,
-          accountName: appState.settings.qrName || "เหรัญญิกประจำห้องเรียน",
+          subject: `[TEST] แจ้งกำหนดชำระเงินห้อง: ${part.title} (${targetSession.label})`,
+          body: bodyText,
+          qrUrl: qrUrl,
+          accountName: appState.settings.qrName || "บัญชีเงินห้องเรียน",
           accountNumber: appState.settings.qrAccount || "-",
-          noReply: noReplyText
+          noReply: noReply
         };
       });
 
       const logEntry = {
         id: Date.now(),
-        timestamp: new Date().toLocaleDateString("th-TH", { year: "numeric", month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" }),
+        timestamp: new Date().toLocaleString("th-TH"),
         partTitle: part.title,
-        weekLabel: `${weekLabel} (${payDate})`,
+        sessionLabel: targetSession.label,
         recipientCount: emailItems.length,
-        status: "ส่งคำสั่งไปยัง Google Apps Script [TEST] แล้ว"
+        status: appState.gasUrl ? "ส่งคำสั่งผ่านชีตทดสอบแล้ว" : "รอเชื่อมต่อ Google Apps Script"
       };
       if (!appState.emailLogs) appState.emailLogs = [];
       appState.emailLogs.unshift(logEntry);
-      if (appState.emailLogs.length > 30) appState.emailLogs.length = 30;
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+      if (appState.emailLogs.length > 30) appState.emailLogs.pop();
+
       const cntEl = document.getElementById("email-log-count");
       if (cntEl) cntEl.textContent = appState.emailLogs.length;
 
-      showToast(`📧 กำลังส่งอีเมลทดสอบพร้อม QR Code ไปยัง ${emailItems.length} อีเมล...`);
-
-      try {
-        await fetch(appState.gasUrl, {
-          method: "POST",
-          mode: "no-cors",
-          headers: { "Content-Type": "text/plain;charset=utf-8" },
-          body: JSON.stringify({
-            action: "sendPaymentEmails",
-            senderName: senderName,
-            siteTitle: appState.settings.siteTitle,
-            emails: emailItems
-          })
-        });
-        playSound("success");
-        showToast(`✅ ส่งคำสั่งอีเมลทดสอบ (${emailItems.length} ฉบับ) เรียบร้อย!`);
-      } catch (err) {
-        showToast("⚠️ ส่งคำสั่งไม่สำเร็จ กรุณาตรวจสอบโค้ด Apps Script ของชีตทดสอบ");
+      if (appState.gasUrl) {
+        try {
+          await fetch(appState.gasUrl, {
+            method: "POST",
+            mode: "no-cors",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify({
+              action: "sendPaymentEmails",
+              senderName: senderName,
+              siteTitle: appState.settings.siteTitle,
+              emails: emailItems
+            })
+          });
+          showToast(`📧 ส่งคำสั่งอีเมลทดสอบ (${emailItems.length} ฉบับ) เรียบร้อย!`);
+        } catch (err) {
+          showToast("⚠️ ส่งคำสั่งอีเมลไม่สำเร็จ กรุณาตรวจสอบการ Deploy Apps Script");
+        }
+      } else {
+        showToast("⚠️ กรุณาเชื่อมต่อ Google Apps Script URL ก่อนส่งอีเมล");
       }
     }
 
     function openGasScriptModal() {
+      playSound("click");
       const code = `function doGet(e) {
   const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
   const val = sheet.getRange("A1").getValue();
@@ -4350,13 +4649,13 @@
 function doPost(e) {
   const data = JSON.parse(e.postData.contents);
 
-  // 1. ส่งอีเมลแจ้งเตือนวันจ่ายเงินอัตโนมัติพร้อม QR Code
+  // 1. ระบบส่งอีเมลแจ้งเตือนวันจ่ายเงินพร้อม QR Code
   if (data.action === "sendPaymentEmails" && Array.isArray(data.emails)) {
     data.emails.forEach(function(item) {
       if (item.to && item.to.indexOf("@") > -1) {
         const htmlBody = \`
           <div style="font-family:sans-serif; max-width:520px; margin:auto; border:1px solid #e2e8f0; border-radius:14px; padding:20px;">
-            <h2 style="color:#d97706; margin-top:0;">💰 \${data.siteTitle || 'ระบบจัดการเงินห้องเรียน (TEST)'}</h2>
+            <h2 style="color:#d97706; margin-top:0;">💰 \${data.siteTitle || 'ระบบจัดการเงินห้องเรียน'}</h2>
             <p style="font-size:15px; line-height:1.6; color:#0f172a;">\${item.body}</p>
             <div style="text-align:center; background:#f8fafc; padding:16px; border-radius:12px; margin:16px 0;">
               <img src="\${item.qrUrl}" width="180" height="180" alt="PromptPay QR" style="border-radius:8px;"/><br>
@@ -4370,14 +4669,14 @@ function doPost(e) {
           to: item.to,
           subject: item.subject,
           htmlBody: htmlBody,
-          name: data.senderName || "ฝ่ายการเงินห้องเรียน (ทดสอบ)"
+          name: data.senderName || "ฝ่ายการเงินห้องเรียน"
         });
       }
     });
     return ContentService.createTextOutput(JSON.stringify({ status: "emails_sent" })).setMimeType(ContentService.MimeType.JSON);
   }
 
-  // 2. บันทึกและซิงค์ฐานข้อมูล
+  // 2. ระบบบันทึกและซิงค์ฐานข้อมูลปกติ
   const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
   sheet.getRange("A1").setValue(e.postData.contents);
   return ContentService.createTextOutput(JSON.stringify({ status: "ok" })).setMimeType(ContentService.MimeType.JSON);
@@ -4387,95 +4686,89 @@ function doPost(e) {
     }
 
     function copyGasScriptCode() {
-      const txt = document.getElementById("gas-code-preview").value;
-      navigator.clipboard.writeText(txt).then(() => {
+      const code = document.getElementById("gas-code-preview").value;
+      navigator.clipboard.writeText(code).then(() => {
         playSound("success");
         showToast("📋 คัดลอกโค้ด Google Apps Script เรียบร้อย!");
       });
     }
 
     function openEmailLogModal() {
+      playSound("click");
       const list = document.getElementById("email-log-list");
-      list.innerHTML = "";
       const logs = appState.emailLogs || [];
       if (logs.length === 0) {
         list.innerHTML = `<p style="text-align:center; color:#64748b; padding:20px;">ยังไม่มีประวัติการส่งอีเมลในโหมดทดสอบ</p>`;
       } else {
-        logs.forEach(l => {
-          const div = document.createElement("div");
-          div.style.cssText = "border:1px solid #e2e8f0; border-left:5px solid #2563eb; border-radius:10px; padding:10px 12px; margin-bottom:8px; background:#f8fafc; font-size:0.84rem;";
-          div.innerHTML = `
-            <div style="display:flex; justify-content:space-between; font-weight:700; color:#1e40af;">
-              <span>📧 ${l.partTitle} — ${l.weekLabel}</span>
-              <span style="font-size:0.75rem; color:#64748b;">${l.timestamp}</span>
+        list.innerHTML = logs.map(lg => `
+          <div style="border:1px solid #e2e8f0; border-left:5px solid #2563eb; border-radius:10px; padding:10px 14px; margin-bottom:10px; background:#f8fafc;">
+            <div style="display:flex; justify-content:space-between; font-size:0.78rem; color:#64748b;">
+              <span>🕒 ${lg.timestamp}</span>
+              <span style="color:#059669; font-weight:700;">${lg.status}</span>
             </div>
-            <div style="margin-top:4px; color:#334155;">จำนวนผู้รับ: <strong>${l.recipientCount} คน</strong> | สถานะ: <span style="color:#059669; font-weight:600;">${l.status}</span></div>
-          `;
-          list.appendChild(div);
-        });
+            <div style="font-weight:700; margin-top:4px;">📧 ${lg.partTitle} — ${lg.sessionLabel}</div>
+            <div style="font-size:0.82rem; color:#334155; margin-top:2px;">ส่งถึงนักเรียนที่มีอีเมลจำนวน <strong>${lg.recipientCount} คน</strong></div>
+          </div>
+        `).join("");
       }
       document.getElementById("email-log-modal").classList.add("open");
     }
 
     function deleteCurrentPart() {
-      if (appState.parts.length <= 1) { showToast("⚠️ ต้องมีพาร์ทอย่างน้อย 1 พาร์ท"); return; }
+      if (appState.parts.length <= 1) { showToast("⚠️ ต้องมีอย่างน้อย 1 พาร์ทในระบบ"); return; }
       const part = getCollectionViewPart();
-      if (!part || !confirm(`ยืนยันการลบ "${part.title}"?`)) return;
+      if (!part || !confirm(`ต้องการลบ "${part.title}" ใช่หรือไม่?`)) return;
       appState.parts = appState.parts.filter(p => p.id !== part.id);
-      appState.settings.activePartId = appState.parts[0].id;
-      appState.settings.collectionViewPartId = appState.parts[0].id;
+      const fallbackId = appState.parts[0].id;
+      appState.settings.activePartId = fallbackId;
+      appState.settings.collectionViewPartId = fallbackId;
       closeModal("part-modal");
       saveData(true);
       showToast("🗑️ ลบพาร์ทเรียบร้อย");
     }
 
-    // ==================== LEDGER ====================
+    // ==================== CORPORATE LEDGER ====================
     function renderLedgerTable() {
       const body = document.getElementById("ledger-table-body");
       const foot = document.getElementById("ledger-table-foot");
       body.innerHTML = "";
       const totals = calculateTotals();
 
-      const rows = [
-        {
-          id: "auto",
-          date: appState.settings.arrearsCutoffDate || new Date().toISOString().split("T")[0],
-          refCode: "REV-CF-001",
-          category: "รายได้กองทุน",
-          type: "income",
-          title: "รายรับรวมจากการเก็บเงินห้องและกิจกรรม (ยอดชำระจริงสะสม)",
-          amount: totals.collectedTotal,
-          locked: true
-        },
-        ...appState.transactions.map((tx, i) => ({
-          ...tx,
-          refCode: tx.type === "income" ? `REV-${String(i + 2).padStart(3, "0")}` : `EXP-${String(i + 1).padStart(3, "0")}`,
-          category: tx.type === "income" ? "รายรับอื่นๆ" : "รายจ่ายดำเนินงาน",
-          locked: false
-        }))
-      ];
+      let runningBalance = totals.collectedTotal;
 
-      let runningBalance = 0;
-      let sumDebit = 0;
-      let sumCredit = 0;
+      const trCol = document.createElement("tr");
+      trCol.style.background = "rgba(5, 150, 105, 0.08)";
+      trCol.innerHTML = `
+        <td>-</td>
+        <td style="font-family:monospace; font-size:0.78rem;">REV-COL-001</td>
+        <td><span style="color:#059669; font-weight:700;">รายได้จัดเก็บ</span></td>
+        <td><strong>ยอดรวมเงินเก็บห้องและกิจกรรมทั้งหมดจากสมาชิก</strong></td>
+        <td style="text-align:right; font-weight:700; color:#059669;">${totals.collectedTotal.toLocaleString("th-TH", { minimumFractionDigits: 2 })}</td>
+        <td style="text-align:right; color:#64748b;">-</td>
+        <td style="text-align:right; font-weight:700;">${runningBalance.toLocaleString("th-TH", { minimumFractionDigits: 2 })}</td>
+        <td class="admin-only no-export no-print">-</td>
+      `;
+      body.appendChild(trCol);
 
-      rows.forEach(tx => {
-        const amt = Number(tx.amount) || 0;
+      const sorted = [...appState.transactions].sort((a, b) => a.date.localeCompare(b.date));
+      sorted.forEach((tx, idx) => {
         const isInc = tx.type === "income";
-        if (isInc) { runningBalance += amt; sumDebit += amt; }
-        else { runningBalance -= amt; sumCredit += amt; }
+        const amt = Number(tx.amount) || 0;
+        if (isInc) runningBalance += amt;
+        else runningBalance -= amt;
 
+        const refCode = `${isInc ? 'REV' : 'EXP'}-${String(idx + 1).padStart(3, '0')}`;
         const tr = document.createElement("tr");
         tr.innerHTML = `
-          <td style="white-space:nowrap;">${tx.date || "-"}</td>
-          <td style="font-family:monospace; font-size:0.8rem;">${tx.refCode}</td>
-          <td><span style="padding:2px 8px; border-radius:6px; font-size:0.75rem; font-weight:700; background:${isInc ? '#dcfce7' : '#fee2e2'}; color:${isInc ? '#166534' : '#991b1b'};">${tx.category}</span></td>
-          <td style="font-weight:500;">${tx.title}</td>
-          <td style="text-align:right; font-weight:700; color:#059669;">${isInc ? amt.toLocaleString("th-TH", { minimumFractionDigits: 2 }) : "-"}</td>
-          <td style="text-align:right; font-weight:700; color:#dc2626;">${!isInc ? amt.toLocaleString("th-TH", { minimumFractionDigits: 2 }) : "-"}</td>
-          <td style="text-align:right; font-weight:700; color:#0284c7;">${runningBalance.toLocaleString("th-TH", { minimumFractionDigits: 2 })}</td>
+          <td>${formatThaiShortDate(tx.date) || tx.date}</td>
+          <td style="font-family:monospace; font-size:0.78rem;">${refCode}</td>
+          <td>${isInc ? '<span style="color:#059669; font-weight:700;">รายรับอื่น</span>' : '<span style="color:#dc2626; font-weight:700;">รายจ่าย</span>'}</td>
+          <td>${tx.title}</td>
+          <td style="text-align:right; font-weight:700; color:#059669;">${isInc ? amt.toLocaleString("th-TH", { minimumFractionDigits: 2 }) : '-'}</td>
+          <td style="text-align:right; font-weight:700; color:#dc2626;">${!isInc ? amt.toLocaleString("th-TH", { minimumFractionDigits: 2 }) : '-'}</td>
+          <td style="text-align:right; font-weight:700;">${runningBalance.toLocaleString("th-TH", { minimumFractionDigits: 2 })}</td>
           <td class="admin-only no-export no-print">
-            ${tx.locked ? '<span style="color:#94a3b8; font-size:0.74rem;">อัตโนมัติ</span>' : `<button type="button" class="btn btn-danger btn-sm" style="padding:3px 8px;" onclick="deleteTransaction(${tx.id})">ลบ</button>`}
+            <button type="button" class="btn btn-danger btn-sm" onclick="deleteTransaction(${tx.id})">ลบ</button>
           </td>
         `;
         body.appendChild(tr);
@@ -4484,10 +4777,10 @@ function doPost(e) {
       if (foot) {
         foot.innerHTML = `
           <tr>
-            <td colspan="4" style="text-align:right; padding:10px;">รวมยอดบัญชีทั้งสิ้น (Total Debit / Credit / Net Balance):</td>
-            <td style="text-align:right; color:#059669; padding:10px;">${sumDebit.toLocaleString("th-TH", { minimumFractionDigits: 2 })}</td>
-            <td style="text-align:right; color:#dc2626; padding:10px;">${sumCredit.toLocaleString("th-TH", { minimumFractionDigits: 2 })}</td>
-            <td style="text-align:right; color:#0284c7; padding:10px; text-decoration:underline;">${runningBalance.toLocaleString("th-TH", { minimumFractionDigits: 2 })}</td>
+            <td colspan="4" style="text-align:right;">รวมยอดบัญชีทั้งสิ้น (Total Accounting Summary):</td>
+            <td style="text-align:right; color:#059669;">${totals.totalIncome.toLocaleString("th-TH", { minimumFractionDigits: 2 })}</td>
+            <td style="text-align:right; color:#dc2626;">${totals.expenseTotal.toLocaleString("th-TH", { minimumFractionDigits: 2 })}</td>
+            <td style="text-align:right; color:#0284c7; font-size:0.95rem; text-decoration:underline;">${totals.balance.toLocaleString("th-TH", { minimumFractionDigits: 2 })}</td>
             <td class="admin-only no-export no-print"></td>
           </tr>
         `;
@@ -4500,12 +4793,13 @@ function doPost(e) {
       const title = document.getElementById("tx-title").value.trim();
       const amount = Number(document.getElementById("tx-amount").value);
       const date = document.getElementById("tx-date").value || new Date().toISOString().split("T")[0];
-      if (!title || amount <= 0) { showToast("⚠️ กรุณากรอกรายการและจำนวนเงิน"); return; }
+      if (!title || amount <= 0) { showToast("⚠️ กรุณากรอกรายการและจำนวนเงินให้ถูกต้อง"); return; }
       appState.transactions.push({ id: Date.now(), date, type, title, amount });
       document.getElementById("tx-title").value = "";
       document.getElementById("tx-amount").value = "";
       playSound("success");
       saveData(true);
+      showToast("💾 บันทึกรายการเรียบร้อย");
     }
 
     function deleteTransaction(id) {
@@ -4518,11 +4812,11 @@ function doPost(e) {
     function renderMembersTable() {
       const body = document.getElementById("members-table-body");
       const keyword = (document.getElementById("member-search")?.value || "").toLowerCase();
-      const canSeeContact = isAdmin || appState.settings.permShowContact !== false;
       body.innerHTML = "";
+      const showContact = isAdmin || appState.settings.permShowContact !== false;
 
       document.querySelectorAll(".col-student-code, .col-student-email").forEach(el => {
-        el.style.display = canSeeContact ? "" : "none";
+        el.style.display = showContact ? "" : "none";
       });
 
       appState.students
@@ -4532,13 +4826,15 @@ function doPost(e) {
           const tr = document.createElement("tr");
           tr.innerHTML = `
             <td><strong>${st.no}</strong></td>
-            <td class="col-student-code" style="display:${canSeeContact ? '' : 'none'}; font-family:monospace; color:#334155;">${st.studentCode || '-'}</td>
-            <td style="font-weight:500;">${st.name}</td>
-            <td class="col-student-email" style="display:${canSeeContact ? '' : 'none'}; color:#0284c7; font-size:0.84rem;">${st.email || '-'}</td>
-            <td style="color:#059669; font-weight:700;">${paid.toLocaleString()} ฿</td>
+            <td style="font-family:monospace; font-size:0.84rem; display:${showContact ? '' : 'none'};">${st.studentCode || '<span style="color:#94a3b8;">-</span>'}</td>
+            <td>${st.name}</td>
+            <td style="font-size:0.84rem; color:#475569; display:${showContact ? '' : 'none'};">${st.email || '<span style="color:#94a3b8;">-</span>'}</td>
+            <td style="font-weight:700; color:#059669;">${paid.toLocaleString()} ฿</td>
             <td class="admin-only">
-              <button type="button" class="btn btn-outline btn-sm" style="padding:3px 7px;" onclick="openMemberEditModal(${st.id})">✏️ แก้ไข</button>
-              <button type="button" class="btn btn-danger btn-sm" style="padding:3px 7px;" onclick="deleteMember(${st.id})">ลบ</button>
+              <div style="display:flex; gap:5px;">
+                <button type="button" class="btn btn-outline btn-sm" onclick="openMemberEditModal(${st.id})">✏️ แก้ไข</button>
+                <button type="button" class="btn btn-danger btn-sm" onclick="deleteMember(${st.id})">ลบ</button>
+              </div>
             </td>
           `;
           body.appendChild(tr);
@@ -4547,10 +4843,11 @@ function doPost(e) {
 
     function openMemberEditModal(studentId = null) {
       if (!isAdmin) return;
+      playSound("click");
       if (studentId) {
         const st = appState.students.find(s => s.id === studentId);
         if (!st) return;
-        document.getElementById("member-modal-title").textContent = `✏️ แก้ไขข้อมูลสมาชิก (เลขที่ ${st.no})`;
+        document.getElementById("member-modal-title").textContent = `✏️ แก้ไขข้อมูลสมาชิกเลขที่ ${st.no}`;
         document.getElementById("edit-mem-id").value = st.id;
         document.getElementById("edit-mem-name").value = st.name;
         document.getElementById("edit-mem-code").value = st.studentCode || "";
@@ -4568,18 +4865,18 @@ function doPost(e) {
     function saveSingleMember() {
       if (!isAdmin) return;
       const idVal = document.getElementById("edit-mem-id").value;
-      const name = document.getElementById("edit-mem-name").value.trim();
-      const studentCode = document.getElementById("edit-mem-code").value.trim();
-      const email = document.getElementById("edit-mem-email").value.trim();
+      const nameVal = document.getElementById("edit-mem-name").value.trim();
+      const codeVal = document.getElementById("edit-mem-code").value.trim();
+      const emailVal = document.getElementById("edit-mem-email").value.trim();
 
-      if (!name) { showToast("⚠️ กรุณากรอกชื่อ-นามสกุล"); return; }
+      if (!nameVal) { showToast("⚠️ กรุณากรอกชื่อ - นามสกุล"); return; }
 
       if (idVal) {
         const st = appState.students.find(s => s.id === Number(idVal));
-        if (st) { st.name = name; st.studentCode = studentCode; st.email = email; }
+        if (st) { st.name = nameVal; st.studentCode = codeVal; st.email = emailVal; }
       } else {
         const nextNo = appState.students.length + 1;
-        appState.students.push({ id: Date.now(), no: nextNo, name, studentCode, email });
+        appState.students.push({ id: Date.now(), no: nextNo, name: nameVal, studentCode: codeVal, email: emailVal });
       }
       closeModal("member-edit-modal");
       playSound("success");
@@ -4587,31 +4884,27 @@ function doPost(e) {
       showToast("✅ บันทึกข้อมูลสมาชิกเรียบร้อย");
     }
 
-    function deleteMember(id) {
-      if (!isAdmin || !confirm("ต้องการลบสมาชิกคนนี้ใช่หรือไม่?")) return;
-      appState.students = appState.students.filter(s => s.id !== id).map((s, idx) => ({ ...s, no: idx + 1 }));
-      saveData(true);
-    }
-
     function bulkEditMembers() {
       if (!isAdmin) return;
+      playSound("click");
       const lines = appState.students.map(s => `${s.name} | ${s.studentCode || ''} | ${s.email || ''}`).join("\n");
       document.getElementById("bulk-members-textarea").value = lines;
       document.getElementById("bulk-members-modal").classList.add("open");
     }
 
     function saveBulkMembers() {
+      if (!isAdmin) return;
       const raw = document.getElementById("bulk-members-textarea").value;
-      const lines = raw.split("\n").map(n => n.trim()).filter(Boolean);
-      if (lines.length === 0) return;
+      const lines = raw.split("\n").map(l => l.trim()).filter(l => l.length > 0);
+      if (lines.length === 0) { showToast("⚠️ กรุณากรอกข้อมูลอย่างน้อย 1 คน"); return; }
 
       appState.students = lines.map((line, idx) => {
         const parts = line.split("|").map(p => p.trim());
         const existing = appState.students[idx];
         return {
-          id: existing ? existing.id : (Date.now() + idx),
+          id: existing ? existing.id : (idx + 1),
           no: idx + 1,
-          name: parts[0] || `นักเรียนทดสอบคนที่ ${idx + 1}`,
+          name: parts[0] || `นักเรียนเลขที่ ${idx + 1}`,
           studentCode: parts[1] !== undefined ? parts[1] : (existing?.studentCode || ""),
           email: parts[2] !== undefined ? parts[2] : (existing?.email || "")
         };
@@ -4619,54 +4912,62 @@ function doPost(e) {
       closeModal("bulk-members-modal");
       playSound("success");
       saveData(true);
-      showToast(`✅ บันทึกข้อมูลสมาชิกทั้งหมด ${appState.students.length} คนเรียบร้อย`);
+      showToast(`✅ บันทึกข้อมูลทั้ง ${appState.students.length} คนเรียบร้อย`);
+    }
+
+    function deleteMember(id) {
+      if (!isAdmin || !confirm("ต้องการลบสมาชิกคนนี้ออกจากรายชื่อใช่หรือไม่?")) return;
+      appState.students = appState.students.filter(s => s.id !== id).map((s, idx) => ({ ...s, no: idx + 1 }));
+      saveData(true);
     }
 
     // ==================== ENHANCED PATCH NOTES ====================
     function renderPatchNotes() {
-      const container = document.getElementById("patch-notes-list");
-      container.innerHTML = "";
-      if (!appState.patchNotes || appState.patchNotes.length === 0) {
-        container.innerHTML = `<p style="color:var(--text-muted); text-align:center; padding:20px;">ยังไม่มีประกาศอัปเดตแพทช์ในขณะนี้</p>`;
+      const list = document.getElementById("patch-notes-list");
+      if (!list) return;
+      list.innerHTML = "";
+      const notes = [...(appState.patchNotes || [])].sort((a, b) => b.id - a.id);
+      if (notes.length === 0) {
+        list.innerHTML = `<p style="text-align:center; color:var(--text-muted); padding:20px;">ยังไม่มีประกาศอัปเดตแพทช์</p>`;
         return;
       }
-
-      appState.patchNotes.forEach(p => {
+      notes.forEach(p => {
         const accent = p.accentColor || "var(--primary)";
         const bg = p.bgColor || "#f8fafc";
-        const txtCol = p.textColor || "#0f172a";
-        const tag = p.tag || "PATCH UPDATE";
+        const txt = p.textColor || "#0f172a";
+        const tag = p.tag || "UPDATE";
 
         const div = document.createElement("div");
         div.className = "patch-card";
         div.style.borderLeftColor = accent;
-        div.style.backgroundColor = bg;
-        div.style.color = txtCol;
+        div.style.background = bg;
+        div.style.color = txt;
 
         div.innerHTML = `
-          ${p.bannerImage ? `<img src="${p.bannerImage}" alt="Patch Banner" style="width:100%; max-height:220px; object-fit:cover; border-radius:10px; margin-bottom:12px;">` : ''}
-          <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:8px;">
-            <div>
-              <span style="background:${accent}; color:white; padding:3px 11px; border-radius:99px; font-size:0.76rem; font-weight:700;">${p.version}</span>
-              <span style="background:rgba(15,23,42,0.08); color:${txtCol}; padding:3px 10px; border-radius:99px; font-size:0.73rem; font-weight:700; margin-left:4px;">${tag}</span>
-              <span style="font-size:0.8rem; opacity:0.75; margin-left:8px;">📅 ${p.date}</span>
-              <h4 style="font-size:1.1rem; margin-top:8px;">${p.heading}</h4>
+          ${p.bannerImage ? `<img src="${p.bannerImage}" alt="Patch Banner" style="width:100%; max-height:210px; object-fit:cover; border-radius:10px; margin-bottom:12px;">` : ''}
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:8px;">
+            <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+              <span style="background:${accent}; color:white; padding:3px 11px; border-radius:99px; font-size:0.78rem; font-weight:700;">${p.version}</span>
+              <span style="background:rgba(15,23,42,0.08); color:${txt}; padding:2px 9px; border-radius:99px; font-size:0.72rem; font-weight:700;">${tag}</span>
+              <span style="font-size:0.82rem; opacity:0.75; margin-left:4px;">📅 ${p.date}</span>
             </div>
-            <div class="admin-only" style="gap:6px;">
-              <button type="button" class="btn btn-outline btn-sm" style="background:white; color:#0f172a;" onclick="openPatchModal(${p.id})">✏️ แก้ไข</button>
-              <button type="button" class="btn btn-danger btn-sm" onclick="deletePatchNote(${p.id})">ลบ</button>
-            </div>
+            ${isAdmin ? `
+              <div style="display:flex; gap:6px;">
+                <button type="button" class="btn btn-outline btn-sm" style="background:white;" onclick="openPatchModal(${p.id})">✏️ แก้ไข</button>
+                <button type="button" class="btn btn-danger btn-sm" onclick="deletePatchNote(${p.id})">ลบ</button>
+              </div>` : ''}
           </div>
-          <p style="margin-top:10px; font-size:0.9rem; line-height:1.65; white-space:pre-line; opacity:0.95;">${p.body}</p>
+          <h4 style="font-size:1.08rem; margin-bottom:8px;">${p.heading}</h4>
+          <div style="font-size:0.9rem; white-space:pre-line; line-height:1.65; opacity:0.92;">${p.body}</div>
         `;
-        container.appendChild(div);
+        list.appendChild(div);
       });
     }
 
     async function handlePatchBannerUpload(event) {
       const file = event.target.files[0];
       if (!file) return;
-      const dataUrl = await compressImageToDataUrl(file, 540, 0.62, 6000);
+      const dataUrl = await compressImageToDataUrl(file, 640, 0.65, 5800);
       document.getElementById("edit-patch-image").value = dataUrl;
       showToast("🖼️ อัปโหลดแบนเนอร์แพทช์เรียบร้อย");
     }
@@ -4679,7 +4980,7 @@ function doPost(e) {
         document.getElementById("patch-modal-title").textContent = "✏️ แก้ไขประกาศอัปเดตแพทช์";
         document.getElementById("edit-patch-id").value = p.id;
         document.getElementById("edit-patch-version").value = p.version;
-        document.getElementById("edit-patch-tag").value = p.tag || "PATCH UPDATE";
+        document.getElementById("edit-patch-tag").value = p.tag || "UPDATE";
         document.getElementById("edit-patch-date").value = p.date;
         document.getElementById("edit-patch-heading").value = p.heading;
         document.getElementById("edit-patch-accent").value = p.accentColor || "#d97706";
@@ -4688,13 +4989,13 @@ function doPost(e) {
         document.getElementById("edit-patch-image").value = p.bannerImage || "";
         document.getElementById("edit-patch-body").value = p.body;
       } else {
-        document.getElementById("patch-modal-title").textContent = "➕ เขียน & ตกแต่งประกาศอัปเดตแพทช์ใหม่";
+        document.getElementById("patch-modal-title").textContent = "➕ เขียนประกาศอัปเดตแพทช์ใหม่";
         document.getElementById("edit-patch-id").value = "";
         document.getElementById("edit-patch-version").value = "V.2.1-TEST";
-        document.getElementById("edit-patch-tag").value = "NEW UPDATE";
+        document.getElementById("edit-patch-tag").value = "SANDBOX UPDATE";
         document.getElementById("edit-patch-date").value = new Date().toISOString().split("T")[0];
         document.getElementById("edit-patch-heading").value = "";
-        document.getElementById("edit-patch-accent").value = appState.settings.primaryColor || "#d97706";
+        document.getElementById("edit-patch-accent").value = "#d97706";
         document.getElementById("edit-patch-bg").value = "#fffbeb";
         document.getElementById("edit-patch-text").value = "#0f172a";
         document.getElementById("edit-patch-image").value = "";
@@ -4705,8 +5006,8 @@ function doPost(e) {
 
     function savePatchNote() {
       const idVal = document.getElementById("edit-patch-id").value;
-      const version = document.getElementById("edit-patch-version").value.trim() || "V.2.0";
-      const tag = document.getElementById("edit-patch-tag").value.trim() || "PATCH UPDATE";
+      const version = document.getElementById("edit-patch-version").value.trim() || "V.2.0-TEST";
+      const tag = document.getElementById("edit-patch-tag").value.trim() || "UPDATE";
       const date = document.getElementById("edit-patch-date").value || new Date().toISOString().split("T")[0];
       const heading = document.getElementById("edit-patch-heading").value.trim();
       const accentColor = document.getElementById("edit-patch-accent").value;
@@ -4714,18 +5015,20 @@ function doPost(e) {
       const textColor = document.getElementById("edit-patch-text").value;
       const bannerImage = normalizeImageUrl(document.getElementById("edit-patch-image").value.trim());
       const body = document.getElementById("edit-patch-body").value.trim();
-      if (!heading || !body) { showToast("⚠️ กรุณากรอกหัวข้อและรายละเอียด"); return; }
 
+      if (!heading || !body) { showToast("⚠️ กรุณากรอกหัวข้อและรายละเอียดแพทช์"); return; }
+
+      const obj = { version, tag, date, heading, accentColor, bgColor, textColor, bannerImage, body };
       if (idVal) {
-        const p = appState.patchNotes.find(x => x.id === Number(idVal));
-        if (p) Object.assign(p, { version, tag, date, heading, accentColor, bgColor, textColor, bannerImage, body });
+        const target = appState.patchNotes.find(x => x.id === Number(idVal));
+        if (target) Object.assign(target, obj);
       } else {
-        appState.patchNotes.unshift({ id: Date.now(), version, tag, date, heading, accentColor, bgColor, textColor, bannerImage, body });
+        appState.patchNotes.push({ id: Date.now(), ...obj });
       }
       closeModal("patch-modal");
       playSound("success");
       saveData(true);
-      showToast("✅ บันทึกประกาศอัปเดตแพทช์เรียบร้อย");
+      showToast("📰 บันทึกประกาศอัปเดตแพทช์เรียบร้อย");
     }
 
     function deletePatchNote(id) {
@@ -4734,12 +5037,13 @@ function doPost(e) {
       saveData(true);
     }
 
-    // ==================== STUDIO SETTINGS, PERMISSIONS & LIVE FILTERS ====================
+    // ==================== STUDIO SETTINGS, LIGHT/DARK THEME & UPGRADED AURORA ====================
     function onSystemThemeChange() {
       const mode = document.getElementById("cfg-system-theme").value;
       if (mode === "dark") {
         document.getElementById("cfg-bg-color").value = "#020617";
-        document.getElementById("cfg-bg-overlay").value = "0.88";
+        document.getElementById("cfg-bg-overlay").value = "0.94";
+        document.getElementById("cfg-aurora-enabled").value = "true";
       } else {
         document.getElementById("cfg-bg-color").value = "#fffbeb";
         document.getElementById("cfg-bg-overlay").value = "0.86";
@@ -4749,11 +5053,11 @@ function doPost(e) {
 
     function applyPreset(name) {
       const presets = {
-        sunset: { primary: "#d97706", accent: "#7c3aed", bg: "#fffbeb" },
-        emerald: { primary: "#059669", accent: "#0284c7", bg: "#f0fdf4" },
-        blue: { primary: "#2563eb", accent: "#06b6d4", bg: "#eff6ff" },
-        sakura: { primary: "#db2777", accent: "#9333ea", bg: "#fdf2f8" },
-        purple: { primary: "#7c3aed", accent: "#ec4899", bg: "#f5f3ff" }
+        sunset: { primary: "#d97706", accent: "#7c3aed", bg: "#fffbeb", mBg: "#78350f" },
+        emerald: { primary: "#059669", accent: "#0284c7", bg: "#f0fdf4", mBg: "#064e3b" },
+        blue: { primary: "#2563eb", accent: "#0891b2", bg: "#eff6ff", mBg: "#1e3a8a" },
+        sakura: { primary: "#db2777", accent: "#f43f5e", bg: "#fdf2f8", mBg: "#831843" },
+        purple: { primary: "#7c3aed", accent: "#4f46e5", bg: "#f5f3ff", mBg: "#4c1d95" }
       };
       const p = presets[name];
       if (!p) return;
@@ -4761,73 +5065,15 @@ function doPost(e) {
       document.getElementById("cfg-primary-color").value = p.primary;
       document.getElementById("cfg-accent-color").value = p.accent;
       document.getElementById("cfg-bg-color").value = p.bg;
+      document.getElementById("cfg-marquee-bg").value = p.mBg;
       saveSettings();
-    }
-
-    function onFestivalPresetChange() {
-      const map = {
-        snow: "❄️ ❅ ❆", confetti: "🎉 🎊 ✨ 🎈", sakura: "🌸 💮 🌺",
-        hearts: "💖 💕 💗", songkran: "💦 💧 🔫", cny: "🧧 🏮 🪙",
-        halloween: "🎃 👻 🦇", loykrathong: "🪷 ✨ 🌕", stars: "✨ ⭐ 🌟", bubbles: "🫧 💧"
-      };
-      const val = document.getElementById("cfg-festival").value;
-      if (map[val]) document.getElementById("cfg-custom-emojis").value = map[val];
-    }
-
-    function previewLiveImageFilters() {
-      const root = document.documentElement;
-      const bgOp = document.getElementById("cfg-bg-opacity").value;
-      const bgBl = document.getElementById("cfg-bg-blur").value;
-      const bgBr = document.getElementById("cfg-bg-bright").value;
-      const bgCo = document.getElementById("cfg-bg-contrast").value;
-      document.getElementById("val-bg-opacity").textContent = bgOp;
-      document.getElementById("val-bg-blur").textContent = bgBl;
-      document.getElementById("val-bg-bright").textContent = bgBr;
-      document.getElementById("val-bg-contrast").textContent = bgCo;
-      root.style.setProperty("--bg-opacity", Number(bgOp) / 100);
-      root.style.setProperty("--bg-blur", bgBl + "px");
-      root.style.setProperty("--bg-brightness", bgBr + "%");
-      root.style.setProperty("--bg-contrast", bgCo + "%");
-
-      const hOp = document.getElementById("cfg-hero-opacity").value;
-      const hBl = document.getElementById("cfg-hero-blur").value;
-      const hBr = document.getElementById("cfg-hero-bright").value;
-      const hCo = document.getElementById("cfg-hero-contrast").value;
-      const hOv = document.getElementById("cfg-hero-overlay").value;
-      const hFx = document.getElementById("cfg-hero-fx")?.value || "none";
-      document.getElementById("val-hero-opacity").textContent = hOp;
-      document.getElementById("val-hero-blur").textContent = hBl;
-      document.getElementById("val-hero-bright").textContent = hBr;
-      document.getElementById("val-hero-contrast").textContent = hCo;
-      document.getElementById("val-hero-overlay").textContent = hOv;
-      root.style.setProperty("--hero-opacity", Number(hOp) / 100);
-      root.style.setProperty("--hero-blur", hBl + "px");
-      root.style.setProperty("--hero-brightness", hBr + "%");
-      root.style.setProperty("--hero-contrast", hCo + "%");
-      root.style.setProperty("--hero-overlay-alpha", Number(hOv) / 100);
-
-      const heroBanner = document.getElementById("ui-hero-banner");
-      if (heroBanner) {
-        heroBanner.classList.remove("fx-aurora", "fx-shimmer", "fx-pulse-glow", "fx-gradient-flow");
-        if (hFx !== "none") heroBanner.classList.add("fx-" + hFx);
-      }
-
-      const lBr = document.getElementById("cfg-logo-bright").value;
-      const lCo = document.getElementById("cfg-logo-contrast").value;
-      const lRd = document.getElementById("cfg-logo-radius").value;
-      document.getElementById("val-logo-bright").textContent = lBr;
-      document.getElementById("val-logo-contrast").textContent = lCo;
-      document.getElementById("val-logo-radius").textContent = lRd;
-      root.style.setProperty("--logo-brightness", lBr + "%");
-      root.style.setProperty("--logo-contrast", lCo + "%");
-      root.style.setProperty("--logo-radius", lRd + "px");
     }
 
     function populateSettingsForm() {
       const s = appState.settings;
       document.getElementById("cfg-gas-url").value = appState.gasUrl || EMBEDDED_GAS_URL;
-      document.getElementById("cfg-org-name").value = s.orgName || "[โหมดทดสอบ] ฝ่ายการเงินและบัญชี กองทุนห้องเรียน";
-      document.getElementById("cfg-org-taxid").value = s.orgTaxId || "TEST-CF-2569";
+      document.getElementById("cfg-org-name").value = s.orgName || "";
+      document.getElementById("cfg-org-taxid").value = s.orgTaxId || "";
       document.getElementById("cfg-org-address").value = s.orgAddress || "";
       document.getElementById("cfg-sign-1").value = s.signName1 || "";
       document.getElementById("cfg-sign-2").value = s.signName2 || "";
@@ -4851,6 +5097,11 @@ function doPost(e) {
       document.getElementById("cfg-glass-blur").value = s.glassBlur || 14;
       document.getElementById("cfg-bg-overlay").value = s.bgOverlay;
 
+      document.getElementById("cfg-bg-url").value = (s.bgImage && !s.bgImage.startsWith("data:")) ? s.bgImage : "";
+      document.getElementById("cfg-hero-url").value = (s.heroBgImage && !s.heroBgImage.startsWith("data:")) ? s.heroBgImage : "";
+      document.getElementById("cfg-logo-url").value = (s.logoImage && !s.logoImage.startsWith("data:")) ? s.logoImage : "";
+      document.getElementById("cfg-qr-url").value = (s.qrImage && !s.qrImage.startsWith("data:")) ? s.qrImage : "";
+
       document.getElementById("cfg-bg-opacity").value = s.bgOpacity ?? 100;
       document.getElementById("cfg-bg-blur").value = s.bgBlur ?? 0;
       document.getElementById("cfg-bg-bright").value = s.bgBrightness ?? 100;
@@ -4867,7 +5118,7 @@ function doPost(e) {
       document.getElementById("cfg-logo-contrast").value = s.logoContrast ?? 100;
       document.getElementById("cfg-logo-radius").value = s.logoRadius ?? 14;
 
-      document.getElementById("cfg-aurora-enabled").value = String(s.auroraEnabled === true);
+      document.getElementById("cfg-aurora-enabled").value = String(s.auroraEnabled !== false);
       document.getElementById("cfg-aurora-scope").value = s.auroraScope || "all";
       document.getElementById("cfg-aurora-c1").value = s.auroraColor1 || "#f59e0b";
       document.getElementById("cfg-aurora-c2").value = s.auroraColor2 || "#ec4899";
@@ -4884,22 +5135,24 @@ function doPost(e) {
       document.getElementById("cfg-ui-anim").value = s.uiAnimMode || "card-hover";
 
       document.getElementById("cfg-email-enabled").value = String(s.emailAutoEnabled !== false);
-      document.getElementById("cfg-email-sender").value = s.emailSenderName || "[ทดสอบ] ฝ่ายการเงินและบัญชี กองทุนห้องเรียน";
-      document.getElementById("cfg-email-template").value = s.emailTemplate || "[ทดสอบระบบ] เรียน {ชื่อ} แจ้งกำหนดการชำระเงินห้อง {พาร์ท} ({สัปดาห์}) วันที่ {วันที่} ยอดที่ต้องชำระ {ยอดเงิน} บาท กรุณาสแกน QR Code ด้านล่างเพื่อชำระเงิน";
-      document.getElementById("cfg-email-noreply").value = s.emailNoReplyText || "⚠️ [ข้อความทดสอบ] อีเมลฉบับนี้เป็นการแจ้งเตือนอัตโนมัติจากระบบทดสอบ กรุณาอย่าตอบกลับ";
+      document.getElementById("cfg-email-sender").value = s.emailSenderName || "";
+      document.getElementById("cfg-email-template").value = s.emailTemplate || "";
+      document.getElementById("cfg-email-noreply").value = s.emailNoReplyText || "";
 
-      document.getElementById("cfg-festival").value = s.festival;
-      document.getElementById("cfg-effect-dir").value = s.effectDirection;
-      document.getElementById("cfg-effect-count").value = s.effectCount;
-      document.getElementById("cfg-effect-speed").value = s.effectSpeed;
-      document.getElementById("cfg-effect-size").value = s.effectSize;
-      document.getElementById("cfg-custom-emojis").value = s.customEmojis;
-      document.getElementById("cfg-qr-mode").value = s.qrMode;
-      document.getElementById("cfg-qr-account").value = s.qrAccount;
-      document.getElementById("cfg-qr-name").value = s.qrName;
-      document.getElementById("cfg-maint-enabled").value = String(s.maintenanceEnabled);
-      document.getElementById("cfg-maint-title").value = s.maintenanceTitle;
-      document.getElementById("cfg-maint-msg").value = s.maintenanceMsg;
+      document.getElementById("cfg-festival").value = s.festival || "none";
+      document.getElementById("cfg-effect-dir").value = s.effectDirection || "fall";
+      document.getElementById("cfg-effect-count").value = s.effectCount || 35;
+      document.getElementById("cfg-effect-speed").value = s.effectSpeed || 1.5;
+      document.getElementById("cfg-effect-size").value = s.effectSize || 20;
+      document.getElementById("cfg-custom-emojis").value = s.customEmojis || "";
+
+      document.getElementById("cfg-qr-mode").value = s.qrMode || "promptpay";
+      document.getElementById("cfg-qr-account").value = s.qrAccount || "";
+      document.getElementById("cfg-qr-name").value = s.qrName || "";
+
+      document.getElementById("cfg-maint-enabled").value = String(s.maintenanceEnabled || false);
+      document.getElementById("cfg-maint-title").value = s.maintenanceTitle || "";
+      document.getElementById("cfg-maint-msg").value = s.maintenanceMsg || "";
       document.getElementById("cfg-maint-eta").value = s.maintenanceEta || "";
 
       document.getElementById("perm-show-stats").value = String(s.permShowStats !== false);
@@ -4911,18 +5164,38 @@ function doPost(e) {
       document.getElementById("perm-show-contact").value = String(s.permShowContact !== false);
       document.getElementById("perm-show-report").value = String(s.permShowReport !== false);
 
-      previewLiveImageFilters();
       updateImageThumbPreviews();
+    }
+
+    function previewLiveImageFilters() {
+      const s = appState.settings;
+      s.bgOpacity = Number(document.getElementById("cfg-bg-opacity").value);
+      s.bgBlur = Number(document.getElementById("cfg-bg-blur").value);
+      s.bgBrightness = Number(document.getElementById("cfg-bg-bright").value);
+      s.bgContrast = Number(document.getElementById("cfg-bg-contrast").value);
+
+      s.heroFx = document.getElementById("cfg-hero-fx").value;
+      s.heroOpacity = Number(document.getElementById("cfg-hero-opacity").value);
+      s.heroBlur = Number(document.getElementById("cfg-hero-blur").value);
+      s.heroBrightness = Number(document.getElementById("cfg-hero-bright").value);
+      s.heroContrast = Number(document.getElementById("cfg-hero-contrast").value);
+      s.heroOverlay = Number(document.getElementById("cfg-hero-overlay").value);
+
+      s.logoBrightness = Number(document.getElementById("cfg-logo-bright").value);
+      s.logoContrast = Number(document.getElementById("cfg-logo-contrast").value);
+      s.logoRadius = Number(document.getElementById("cfg-logo-radius").value);
+
+      applyAllSettings();
     }
 
     function saveSettings() {
       const s = appState.settings;
-      s.orgName = document.getElementById("cfg-org-name").value.trim() || "[โหมดทดสอบ] ฝ่ายการเงินและบัญชี กองทุนห้องเรียน";
-      s.orgTaxId = document.getElementById("cfg-org-taxid").value.trim() || "TEST-CF-2569";
-      s.orgAddress = document.getElementById("cfg-org-address").value.trim();
-      s.signName1 = document.getElementById("cfg-sign-1").value.trim();
-      s.signName2 = document.getElementById("cfg-sign-2").value.trim();
-      s.signName3 = document.getElementById("cfg-sign-3").value.trim();
+      s.orgName = document.getElementById("cfg-org-name").value;
+      s.orgTaxId = document.getElementById("cfg-org-taxid").value;
+      s.orgAddress = document.getElementById("cfg-org-address").value;
+      s.signName1 = document.getElementById("cfg-sign-1").value;
+      s.signName2 = document.getElementById("cfg-sign-2").value;
+      s.signName3 = document.getElementById("cfg-sign-3").value;
       s.siteTitle = document.getElementById("cfg-site-title").value;
       s.siteSubtitle = document.getElementById("cfg-site-subtitle").value;
       s.heroBadge = document.getElementById("cfg-hero-badge").value;
@@ -4973,9 +5246,9 @@ function doPost(e) {
       s.uiAnimMode = document.getElementById("cfg-ui-anim").value;
 
       s.emailAutoEnabled = document.getElementById("cfg-email-enabled").value === "true";
-      s.emailSenderName = document.getElementById("cfg-email-sender").value.trim();
+      s.emailSenderName = document.getElementById("cfg-email-sender").value;
       s.emailTemplate = document.getElementById("cfg-email-template").value;
-      s.emailNoReplyText = document.getElementById("cfg-email-noreply").value.trim();
+      s.emailNoReplyText = document.getElementById("cfg-email-noreply").value;
 
       s.festival = document.getElementById("cfg-festival").value;
       s.effectDirection = document.getElementById("cfg-effect-dir").value;
@@ -4983,9 +5256,11 @@ function doPost(e) {
       s.effectSpeed = Number(document.getElementById("cfg-effect-speed").value) || 1.5;
       s.effectSize = Number(document.getElementById("cfg-effect-size").value) || 20;
       s.customEmojis = document.getElementById("cfg-custom-emojis").value;
+
       s.qrMode = document.getElementById("cfg-qr-mode").value;
       s.qrAccount = document.getElementById("cfg-qr-account").value;
       s.qrName = document.getElementById("cfg-qr-name").value;
+
       s.maintenanceEnabled = document.getElementById("cfg-maint-enabled").value === "true";
       s.maintenanceTitle = document.getElementById("cfg-maint-title").value;
       s.maintenanceMsg = document.getElementById("cfg-maint-msg").value;
@@ -5001,15 +5276,12 @@ function doPost(e) {
       s.permShowReport = document.getElementById("perm-show-report").value === "true";
 
       const newPass = document.getElementById("cfg-new-password").value.trim();
-      if (newPass) {
-        appState.adminPass = newPass;
-        document.getElementById("cfg-new-password").value = "";
-      }
+      if (newPass) { appState.adminPass = newPass; document.getElementById("cfg-new-password").value = ""; }
 
       applyAllSettings();
-      saveData(true);
       playSound("success");
-      showToast("💾 บันทึกการตั้งค่าทั้งหมดเรียบร้อย");
+      saveData(true);
+      showToast("✅ บันทึกและซิงค์การตั้งค่าขึ้นชีตทดสอบเรียบร้อย!");
     }
 
     function applyAllSettings() {
@@ -5017,91 +5289,99 @@ function doPost(e) {
       const root = document.documentElement;
       const isDark = s.systemTheme === "dark";
 
-      if (isDark) {
-        document.body.classList.add("theme-dark");
-        root.style.setProperty("--bg-color", s.bgColor === "#fffbeb" ? "#020617" : s.bgColor);
-        root.style.setProperty("--card-bg", "rgba(15, 23, 42, 0.88)");
-        root.style.setProperty("--text-main", "#f8fafc");
-        root.style.setProperty("--text-muted", "#94a3b8");
-        root.style.setProperty("--border-color", "rgba(71, 85, 105, 0.75)");
-        root.style.setProperty("--table-bg", "#0f172a");
-        root.style.setProperty("--table-head-bg", "#1e293b");
-        root.style.setProperty("--table-text", "#f1f5f9");
-      } else {
-        document.body.classList.remove("theme-dark");
-        root.style.setProperty("--bg-color", s.bgColor || "#fffbeb");
-        root.style.setProperty("--card-bg", "rgba(255, 255, 255, 0.92)");
-        root.style.setProperty("--text-main", "#0f172a");
-        root.style.setProperty("--text-muted", "#475569");
-        root.style.setProperty("--border-color", "rgba(203, 213, 225, 0.85)");
-        root.style.setProperty("--table-bg", "#ffffff");
-        root.style.setProperty("--table-head-bg", "#f8fafc");
-        root.style.setProperty("--table-text", "#0f172a");
-      }
+      if (isDark) document.body.classList.add("theme-dark");
+      else document.body.classList.remove("theme-dark");
 
       root.style.setProperty("--primary", s.primaryColor);
       root.style.setProperty("--primary-dark", s.primaryColor);
       root.style.setProperty("--accent", s.accentColor);
+      root.style.setProperty("--bg-color", isDark ? (s.bgColor === "#fffbeb" ? "#020617" : s.bgColor) : s.bgColor);
+      root.style.setProperty("--card-bg", isDark ? "rgba(15, 23, 42, 0.88)" : "rgba(255, 255, 255, 0.92)");
+      root.style.setProperty("--text-main", isDark ? "#f8fafc" : "#0f172a");
+      root.style.setProperty("--text-muted", isDark ? "#94a3b8" : "#475569");
+      root.style.setProperty("--border-color", isDark ? "rgba(71, 85, 105, 0.65)" : "rgba(203, 213, 225, 0.85)");
+      root.style.setProperty("--table-bg", isDark ? "#0f172a" : "#ffffff");
+      root.style.setProperty("--table-head-bg", isDark ? "#1e293b" : "#f8fafc");
+      root.style.setProperty("--table-text", isDark ? "#f8fafc" : "#0f172a");
+
       root.style.setProperty("--font-family", s.fontFamily);
       root.style.setProperty("--font-scale", (s.fontScale || 100) / 100);
       root.style.setProperty("--radius", (s.borderRadius || 18) + "px");
-      root.style.setProperty("--glass-blur", (s.glassBlur ?? 14) + "px");
+      root.style.setProperty("--glass-blur", (s.glassBlur || 14) + "px");
       root.style.setProperty("--bg-overlay", s.bgOverlay || 0.86);
       root.style.setProperty("--marquee-speed", (s.marqueeSpeed || 18) + "s");
+
+      root.style.setProperty("--toast-bg", s.marqueeBg || "#0f172a");
+      root.style.setProperty("--toast-color", s.marqueeColor || "#ffffff");
+      root.style.setProperty("--toast-border", s.primaryColor || "#f59e0b");
 
       root.style.setProperty("--bg-opacity", (s.bgOpacity ?? 100) / 100);
       root.style.setProperty("--bg-blur", (s.bgBlur ?? 0) + "px");
       root.style.setProperty("--bg-brightness", (s.bgBrightness ?? 100) + "%");
       root.style.setProperty("--bg-contrast", (s.bgContrast ?? 100) + "%");
+
       root.style.setProperty("--hero-opacity", (s.heroOpacity ?? 100) / 100);
       root.style.setProperty("--hero-blur", (s.heroBlur ?? 0) + "px");
       root.style.setProperty("--hero-brightness", (s.heroBrightness ?? 100) + "%");
       root.style.setProperty("--hero-contrast", (s.heroContrast ?? 100) + "%");
       root.style.setProperty("--hero-overlay-alpha", (s.heroOverlay ?? 42) / 100);
+
       root.style.setProperty("--logo-brightness", (s.logoBrightness ?? 100) + "%");
       root.style.setProperty("--logo-contrast", (s.logoContrast ?? 100) + "%");
       root.style.setProperty("--logo-radius", (s.logoRadius ?? 14) + "px");
 
-      const auroraLayer = document.getElementById("global-aurora-layer");
-      if (auroraLayer) {
+      // Upgraded Curtain Aurora Borealis
+      const auroraEl = document.getElementById("global-aurora-layer");
+      if (auroraEl) {
         root.style.setProperty("--aurora-c1", s.auroraColor1 || "#f59e0b");
         root.style.setProperty("--aurora-c2", s.auroraColor2 || "#ec4899");
         root.style.setProperty("--aurora-c3", s.auroraColor3 || "#8b5cf6");
         root.style.setProperty("--aurora-opacity", (s.auroraOpacity ?? 65) / 100);
         root.style.setProperty("--aurora-sharpness", (s.auroraSharpness ?? 14) + "px");
         root.style.setProperty("--aurora-speed", (s.auroraSpeed ?? 12) + "s");
-        auroraLayer.classList.toggle("active", s.auroraEnabled === true);
+
+        const isHomeActive = document.getElementById("page-home")?.classList.contains("active");
+        const shouldShowAurora = s.auroraEnabled && (s.auroraScope !== "home" || isHomeActive);
+        if (shouldShowAurora) auroraEl.classList.add("active");
+        else auroraEl.classList.remove("active");
       }
 
-      const auraFrame = document.getElementById("screen-aura-frame");
-      root.style.setProperty("--aura-color-1", s.auraColor1 || "#f59e0b");
-      root.style.setProperty("--aura-color-2", s.auraColor2 || "#7c3aed");
-      auraFrame.className = "";
-      if (s.auraMode && s.auraMode !== "none") {
-        auraFrame.classList.add("active");
-        if (s.auraMode === "pulse") auraFrame.classList.add("aura-pulse");
-        if (s.auraMode === "rainbow") auraFrame.classList.add("aura-rainbow");
+      // Screen Aura & UI Animations
+      const auraEl = document.getElementById("screen-aura-frame");
+      if (auraEl) {
+        root.style.setProperty("--aura-color-1", s.auraColor1 || "#f59e0b");
+        root.style.setProperty("--aura-color-2", s.auraColor2 || "#7c3aed");
+        auraEl.className = "";
+        if (s.auraMode && s.auraMode !== "none") {
+          auraEl.classList.add("active");
+          if (s.auraMode === "pulse") auraEl.classList.add("aura-pulse");
+          else if (s.auraMode === "rainbow") auraEl.classList.add("aura-rainbow");
+        }
       }
 
       document.body.classList.remove("anim-card-hover", "anim-gradient-bg");
       if (s.uiAnimMode === "card-hover") document.body.classList.add("anim-card-hover");
-      if (s.uiAnimMode === "gradient-bg") document.body.classList.add("anim-card-hover", "anim-gradient-bg");
+      else if (s.uiAnimMode === "gradient-bg") document.body.classList.add("anim-card-hover", "anim-gradient-bg");
 
-      const bgNorm = normalizeImageUrl(s.bgImage);
-      root.style.setProperty("--bg-image", bgNorm ? `url("${bgNorm}")` : "none");
+      const cleanBg = normalizeImageUrl(s.bgImage);
+      root.style.setProperty("--bg-image", cleanBg ? `url("${cleanBg}")` : "none");
 
-      const heroNorm = normalizeImageUrl(s.heroBgImage);
-      const heroBanner = document.getElementById("ui-hero-banner");
-      heroBanner.classList.remove("fx-aurora", "fx-shimmer", "fx-pulse-glow", "fx-gradient-flow");
-      if (s.heroFx && s.heroFx !== "none") heroBanner.classList.add("fx-" + s.heroFx);
+      const heroEl = document.getElementById("ui-hero-banner");
+      const cleanHero = normalizeImageUrl(s.heroBgImage);
+      heroEl.classList.remove("fx-aurora", "fx-shimmer", "fx-pulse-glow", "fx-gradient-flow");
+      if (s.heroFx && s.heroFx !== "none") heroEl.classList.add("fx-" + s.heroFx);
 
-      if (heroNorm) {
-        root.style.setProperty("--hero-bg-image", `url("${heroNorm}")`);
-        heroBanner.classList.add("has-cover");
+      if (cleanHero) {
+        root.style.setProperty("--hero-bg-image", `url("${cleanHero}")`);
+        heroEl.classList.add("has-cover");
       } else {
         root.style.setProperty("--hero-bg-image", "none");
-        heroBanner.classList.remove("has-cover");
+        heroEl.classList.remove("has-cover");
       }
+
+      const logoBox = document.getElementById("ui-brand-logo");
+      const cleanLogo = normalizeImageUrl(s.logoImage);
+      logoBox.innerHTML = cleanLogo ? `<img src="${cleanLogo}" alt="Logo">` : "🧪";
 
       document.getElementById("ui-site-title").textContent = s.siteTitle;
       document.getElementById("ui-site-subtitle").textContent = s.siteSubtitle;
@@ -5109,98 +5389,117 @@ function doPost(e) {
       document.getElementById("ui-hero-title").textContent = s.heroTitle;
       document.getElementById("ui-hero-desc").textContent = s.heroDesc;
 
-      const logoNorm = normalizeImageUrl(s.logoImage);
-      const logoEl = document.getElementById("ui-brand-logo");
-      logoEl.innerHTML = logoNorm ? `<img src="${logoNorm}" alt="Logo">` : "🧪";
-
       const mWrap = document.getElementById("ui-marquee-wrap");
-      const mText = document.getElementById("ui-marquee-text");
-      mWrap.style.display = s.showMarquee === false ? "none" : "flex";
       mWrap.style.background = s.marqueeBg;
       mWrap.style.color = s.marqueeColor;
-      mText.textContent = s.marqueeText;
+      document.getElementById("ui-marquee-text").textContent = s.marqueeText;
 
-      const maint = document.getElementById("maintenance-overlay");
-      if (s.maintenanceEnabled && !isAdmin) maint.classList.add("active");
-      else maint.classList.remove("active");
-      document.getElementById("ui-maint-title").textContent = s.maintenanceTitle;
-      document.getElementById("ui-maint-msg").textContent = s.maintenanceMsg;
-      const etaEl = document.getElementById("ui-maint-eta");
-      etaEl.textContent = s.maintenanceEta ? `⏰ คาดว่าจะเปิดใช้งานอีกครั้ง: ${s.maintenanceEta}` : "";
-      const maintNorm = normalizeImageUrl(s.maintImage);
-      const maintImgWrap = document.getElementById("ui-maint-image-wrap");
-      maintImgWrap.innerHTML = maintNorm
-        ? `<img src="${maintNorm}" alt="Maintenance" style="max-width:210px; max-height:170px; border-radius:16px; border:2px solid rgba(255,255,255,0.28); object-fit:cover;">`
-        : `<div style="font-size: 4rem;">🚧</div>`;
-      const maintBgNorm = normalizeImageUrl(s.maintBgImage);
-      maint.style.backgroundImage = maintBgNorm ? `url("${maintBgNorm}")` : "none";
+      const setVis = (id, allow) => {
+        const el = document.getElementById(id);
+        if (el) el.style.display = (isAdmin || allow !== false) ? "" : "none";
+      };
+      setVis("block-stats", s.permShowStats);
+      setVis("btn-hero-qr", s.permShowQr);
+      setVis("nav-tab-collect", s.permTabCollect);
+      setVis("nav-tab-arrears", s.permTabArrears);
+      setVis("nav-tab-ledger", s.permTabLedger);
+      setVis("nav-tab-members", s.permTabMembers);
+      setVis("btn-public-report", s.permShowReport);
 
-      const statsEl = document.getElementById("block-stats");
-      if (statsEl) statsEl.style.display = (isAdmin || s.permShowStats !== false) ? "grid" : "none";
-      const qrBtn = document.getElementById("btn-hero-qr");
-      if (qrBtn) qrBtn.style.display = (isAdmin || s.permShowQr !== false) ? "inline-flex" : "none";
-      const repBtn = document.getElementById("btn-public-report");
-      if (repBtn) repBtn.style.display = (isAdmin || s.permShowReport !== false) ? "inline-flex" : "none";
+      const maintOverlay = document.getElementById("maintenance-overlay");
+      if (s.maintenanceEnabled && !isAdmin) {
+        maintOverlay.classList.add("active");
+        const cleanMaintBg = normalizeImageUrl(s.maintBgImage);
+        maintOverlay.style.backgroundImage = cleanMaintBg ? `url("${cleanMaintBg}")` : "none";
+        document.getElementById("ui-maint-title").textContent = s.maintenanceTitle || "เว็บไซต์ปิดปรับปรุงชั่วคราว";
+        document.getElementById("ui-maint-msg").textContent = s.maintenanceMsg || "";
+        document.getElementById("ui-maint-eta").textContent = s.maintenanceEta ? `⏰ คาดว่าจะเปิดใช้งานอีกครั้ง: ${s.maintenanceEta}` : "";
+        const imgWrap = document.getElementById("ui-maint-image-wrap");
+        const cleanMaintImg = normalizeImageUrl(s.maintImage);
+        imgWrap.innerHTML = cleanMaintImg
+          ? `<img src="${cleanMaintImg}" alt="Maintenance" style="max-width: 240px; max-height: 200px; border-radius: 18px; box-shadow: 0 12px 30px rgba(0,0,0,0.45);">`
+          : `<div style="font-size: 4rem;">🚧</div>`;
+      } else {
+        maintOverlay.classList.remove("active");
+      }
 
-      const tabCollect = document.getElementById("nav-tab-collect");
-      if (tabCollect) tabCollect.style.display = (isAdmin || s.permTabCollect !== false) ? "inline-flex" : "none";
-      const tabArrears = document.getElementById("nav-tab-arrears");
-      if (tabArrears) tabArrears.style.display = (isAdmin || s.permTabArrears !== false) ? "inline-flex" : "none";
-      const tabLedger = document.getElementById("nav-tab-ledger");
-      if (tabLedger) tabLedger.style.display = (isAdmin || s.permTabLedger !== false) ? "inline-flex" : "none";
-      const tabMembers = document.getElementById("nav-tab-members");
-      if (tabMembers) tabMembers.style.display = (isAdmin || s.permTabMembers !== false) ? "inline-flex" : "none";
-
-      const newSig = `${s.festival}|${s.customEmojis}|${s.effectDirection}|${s.effectCount}|${s.effectSpeed}|${s.effectSize}`;
+      const newSig = `${s.festival}_${s.customEmojis}_${s.effectDirection}_${s.effectCount}_${s.effectSpeed}_${s.effectSize}`;
       if (newSig !== currentFestivalSignature) {
         currentFestivalSignature = newSig;
-        initFestivalParticles();
+        startFestivalEffect();
       }
     }
 
-    // ==================== FESTIVAL PARTICLES ====================
-    let particles = [];
-    let animFrameId = null;
+    // ==================== FESTIVAL ENGINE ====================
+    let festivalAnimId = null;
+    const festivalEmojisMap = {
+      snow: ["❄️", "❅", "❆"], confetti: ["🎉", "🎊", "✨", "🎈"], sakura: ["🌸", "💮", "🌷"],
+      hearts: ["💖", "💕", "💗", "❤️"], songkran: ["💦", "💧", "🔫", "🌼"], cny: ["🧧", "🏮", "🐉", "🪙"],
+      halloween: ["🎃", "👻", "🦇", "🕷️"], loykrathong: ["🪷", "🕯️", "🌕", "✨"], stars: ["✨", "⭐", "🌟", "💫"], bubbles: ["🫧", "💧", "⚪"]
+    };
 
-    function initFestivalParticles() {
+    function onFestivalPresetChange() {
+      const preset = document.getElementById("cfg-festival").value;
+      if (festivalEmojisMap[preset]) document.getElementById("cfg-custom-emojis").value = festivalEmojisMap[preset].join(" ");
+    }
+
+    function startFestivalEffect() {
       const canvas = document.getElementById("festival-canvas");
       const ctx = canvas.getContext("2d");
-      canvas.width = window.innerWidth; canvas.height = window.innerHeight;
-      if (animFrameId) cancelAnimationFrame(animFrameId);
+      if (festivalAnimId) cancelAnimationFrame(festivalAnimId);
       const s = appState.settings;
       if (!s.festival || s.festival === "none") { ctx.clearRect(0, 0, canvas.width, canvas.height); return; }
 
-      const emojiList = (s.customEmojis || "✨").split(/\s+/).filter(Boolean);
-      const count = s.effectCount || 35;
-      particles = Array.from({ length: count }, () => ({
+      canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+      let symbols = [];
+      if (s.festival === "custom" && s.customEmojis) {
+        symbols = s.customEmojis.split(/\s+/).filter(x => x.trim().length > 0);
+      }
+      if (symbols.length === 0) symbols = festivalEmojisMap[s.festival] || ["✨"];
+
+      const count = Number(s.effectCount) || 35;
+      const baseSpeed = Number(s.effectSpeed) || 1.5;
+      const baseSize = Number(s.effectSize) || 20;
+      const dir = s.effectDirection || "fall";
+
+      const particles = Array.from({ length: count }, () => ({
         x: Math.random() * canvas.width,
         y: Math.random() * canvas.height,
-        emoji: emojiList[Math.floor(Math.random() * emojiList.length)],
-        speed: (Math.random() * 0.8 + 0.6) * (s.effectSpeed || 1.5),
-        size: (Math.random() * 8 + (s.effectSize || 20)),
-        drift: (Math.random() - 0.5) * 1.2
+        size: baseSize * (0.75 + Math.random() * 0.5),
+        speedY: baseSpeed * (0.6 + Math.random() * 0.8),
+        speedX: (Math.random() - 0.5) * 1.2,
+        char: symbols[Math.floor(Math.random() * symbols.length)]
       }));
 
       function animate() {
         ctx.clearRect(0, 0, canvas.width, canvas.height);
         particles.forEach(p => {
-          ctx.font = `${p.size}px serif`;
-          ctx.fillText(p.emoji, p.x, p.y);
-          if (s.effectDirection === "rise") { p.y -= p.speed; p.x += p.drift; if (p.y < -30) { p.y = canvas.height + 20; p.x = Math.random() * canvas.width; } }
-          else if (s.effectDirection === "float") { p.x += p.drift; p.y += Math.sin(Date.now() * 0.002 + p.x) * 0.5; if (p.x > canvas.width) p.x = 0; if (p.x < 0) p.x = canvas.width; }
-          else { p.y += p.speed; p.x += p.drift; if (p.y > canvas.height + 30) { p.y = -20; p.x = Math.random() * canvas.width; } }
+          ctx.font = `${p.size}px sans-serif`;
+          ctx.fillText(p.char, p.x, p.y);
+          if (dir === "fall") {
+            p.y += p.speedY; p.x += Math.sin(p.y * 0.015) * 0.7;
+            if (p.y > canvas.height + 30) { p.y = -20; p.x = Math.random() * canvas.width; }
+          } else if (dir === "rise") {
+            p.y -= p.speedY; p.x += Math.sin(p.y * 0.015) * 0.7;
+            if (p.y < -30) { p.y = canvas.height + 20; p.x = Math.random() * canvas.width; }
+          } else {
+            p.x += p.speedX; p.y += Math.sin(p.x * 0.02) * 0.6;
+            if (p.x > canvas.width + 20) p.x = -20;
+            if (p.x < -20) p.x = canvas.width + 20;
+          }
         });
-        animFrameId = requestAnimationFrame(animate);
+        festivalAnimId = requestAnimationFrame(animate);
       }
       animate();
     }
 
-    window.addEventListener("resize", () => {
-      const canvas = document.getElementById("festival-canvas");
-      if (canvas) { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
-    });
+    // ==================== AUDIO & TOAST ====================
+    function toggleAudioMute() {
+      isMuted = !isMuted;
+      document.getElementById("btn-audio-toggle").textContent = isMuted ? "🔇" : "🔊";
+      showToast(isMuted ? "🔇 ปิดเสียงแล้ว" : "🔊 เปิดเสียงแล้ว");
+    }
 
-    // ==================== SOUND & TOAST ====================
     function playSound(type) {
       if (isMuted) return;
       try {
@@ -5209,18 +5508,10 @@ function doPost(e) {
         const gain = audioCtx.createGain();
         osc.connect(gain); gain.connect(audioCtx.destination);
         const now = audioCtx.currentTime;
-        if (type === "success") { osc.frequency.setValueAtTime(523.25, now); osc.frequency.setValueAtTime(659.25, now + 0.07); }
-        else if (type === "error") { osc.frequency.setValueAtTime(220, now); }
-        else { osc.frequency.setValueAtTime(440, now); }
-        gain.gain.setValueAtTime(0.05, now);
-        gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.16);
-        osc.start(now); osc.stop(now + 0.16);
+        if (type === "click") { osc.frequency.setValueAtTime(520, now); gain.gain.setValueAtTime(0.05, now); osc.start(now); osc.stop(now + 0.05); }
+        else if (type === "success") { osc.frequency.setValueAtTime(600, now); osc.frequency.setValueAtTime(850, now + 0.08); gain.gain.setValueAtTime(0.07, now); osc.start(now); osc.stop(now + 0.16); }
+        else if (type === "error") { osc.type = "sawtooth"; osc.frequency.setValueAtTime(180, now); gain.gain.setValueAtTime(0.07, now); osc.start(now); osc.stop(now + 0.18); }
       } catch (e) {}
-    }
-
-    function toggleAudioMute() {
-      isMuted = !isMuted;
-      document.getElementById("btn-audio-toggle").textContent = isMuted ? "🔇" : "🔊";
     }
 
     function showToast(msg) {
@@ -5228,7 +5519,7 @@ function doPost(e) {
       t.textContent = msg;
       t.classList.add("show");
       clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => { t.classList.remove("show"); }, 3400);
+      toastTimer = setTimeout(() => { t.classList.remove("show"); }, 3200);
     }
   </script>
 </body>
